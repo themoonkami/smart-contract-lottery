@@ -1,0 +1,46 @@
+Compiling 44 files with Solc 0.8.30
+Solc 0.8.30 finished in 1.84s
+Compiler run successful with warnings:
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> script/Interactions.s.sol:20:57:
+   |
+20 |     function createSubscription(address vrfCoordinator, address account) public returns (uint256, address) {
+   |                                                         ^^^^^^^^^^^^^^^
+
+Analysing contracts...
+Running tests...
+
+Ran 14 tests for test/unit/RaffleTest.t.sol:RaffleTest
+[PASS] testCheckUpkeepReturnsFalseIfEnoughTimeHasntPassed() (gas: 20850)
+[PASS] testCheckUpkeepReturnsFalseIfItHasNoBalance() (gas: 20883)
+[PASS] testCheckUpkeepReturnsFalseIfRaffleIsNotOpen() (gas: 225666)
+[PASS] testCheckUpkeepReturnsTrueWhenParametersGood() (gas: 76926)
+[PASS] testDontAllowEntranceWhenRaffleIsCalculating() (gas: 230638)
+[PASS] testEnteringRaffleEmitsEvent() (gas: 69732)
+[PASS] testFulfillRandomWordsCanOnlyBeCalledAfterPerformUpkeep(uint256) (runs: 1001, μ: 82362, ~: 82362)
+[PASS] testFulfillRandomWordsPicksAWinnerResetsAndSendsMoney() (gas: 327074)
+[PASS] testPerformUpkeepCanOnlyBeCalledIfCheckUpkeepReturnsTrue() (gas: 223031)
+[PASS] testPerformUpkeepRevertsIfCheckUpkeepIsFalse() (gas: 75065)
+[PASS] testPerformUpkeepUpdatesRaffleStateAndEmitsRequestId() (gas: 229971)
+[PASS] testRaffleInitializationState() (gas: 8057)
+[PASS] testRaffleRecordsPlayerWhenTheyEnter() (gas: 70128)
+[PASS] testRaffleRevertsIfWeDontPayEnoughEth() (gas: 11121)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 80.25ms (76.40ms CPU time)
+
+Ran 1 test suite in 314.19ms (80.25ms CPU time): 14 tests passed, 0 failed, 0 skipped (14 total tests)
+
+╭---------------------------+------------------+------------------+---------------+----------------╮
+| File                      | % Lines          | % Statements     | % Branches    | % Funcs        |
++==================================================================================================+
+| script/DeployRaffle.s.sol | 87.50% (14/16)   | 95.00% (19/20)   | 100.00% (1/1) | 50.00% (1/2)   |
+|---------------------------+------------------+------------------+---------------+----------------|
+| script/HelperConfig.s.sol | 80.95% (17/21)   | 90.00% (18/20)   | 40.00% (2/5)  | 60.00% (3/5)   |
+|---------------------------+------------------+------------------+---------------+----------------|
+| script/Interactions.s.sol | 44.23% (23/52)   | 42.86% (21/49)   | 50.00% (1/2)  | 33.33% (3/9)   |
+|---------------------------+------------------+------------------+---------------+----------------|
+| src/Raffle.sol            | 94.12% (48/51)   | 95.92% (47/49)   | 75.00% (3/4)  | 90.00% (9/10)  |
+|---------------------------+------------------+------------------+---------------+----------------|
+| test/mocks/LinkToken.sol  | 11.76% (2/17)    | 7.69% (1/13)     | 0.00% (0/1)   | 20.00% (1/5)   |
+|---------------------------+------------------+------------------+---------------+----------------|
+| Total                     | 66.24% (104/157) | 70.20% (106/151) | 53.85% (7/13) | 54.84% (17/31) |
+╰---------------------------+------------------+------------------+---------------+----------------╯
